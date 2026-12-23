@@ -1,7 +1,7 @@
 {
-  "version": "20261223093807",
-  "notes": "إصلاح ظهور الإصدار السابق بعد النشر: المنصة تقرأ الإصدار من واجهة GitHub المباشرة أولاً.",
-  "size": 75868672,
-  "sha256": "2b889133d459ecf7208f1b717a5b54fbee504df9bb39c4bedb390d3243fd89f0",
-  "sig": "eTkwbCxO7+PGg3K+YjiX/Uvfz7qOtzjC2m58IOaT+qkxyXHQoK8q8AGFbhsX8nMaS7vLlfkABjvg/RNTAS7QBg=="
+  "version": "20261223110704",
+  "notes": "إصلاح زر «إضافة موظف» في المستقيلين، ويوم الحضور في تطبيق الجوال من 4 فجراً إلى 4 فجراً.",
+  "size": 75870720,
+  "sha256": "65b57c59715ac3dc19b8f3edb9567cff8366730135ed67de79b1acfeba77fe49",
+  "sig": "40hXtyQU3AZGdBiIxebHumnx2dg5b4cW38HLb0asnLaopeiekZWGBm8R51lEfjt6jgdl4bBQXwB6AELe5qOhAA=="
 }
