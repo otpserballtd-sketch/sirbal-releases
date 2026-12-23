@@ -1,7 +1,7 @@
 {
-  "version": "20261223092728",
-  "notes": "شاشة «نشر تحديث» في المنصة: تنشر التحديث الموقّع بنفسك، ويحتفظ مستودع الإصدارات بآخر 7 إصدارات.",
-  "size": 75859456,
-  "sha256": "d581f6f3fe99ff806517329f309d69470cfa5af93c0b506d857e8f08cf2cca9f",
-  "sig": "VXKOXfFlT6mmy4KlZEMbZVu2LjMFh54HhRKx4AEpbcPNwGCFBf1tliYojViIdinAEMrLME7UEOp1ujY/TimxDA=="
+  "version": "20261223093807",
+  "notes": "إصلاح ظهور الإصدار السابق بعد النشر: المنصة تقرأ الإصدار من واجهة GitHub المباشرة أولاً.",
+  "size": 75868672,
+  "sha256": "2b889133d459ecf7208f1b717a5b54fbee504df9bb39c4bedb390d3243fd89f0",
+  "sig": "eTkwbCxO7+PGg3K+YjiX/Uvfz7qOtzjC2m58IOaT+qkxyXHQoK8q8AGFbhsX8nMaS7vLlfkABjvg/RNTAS7QBg=="
 }
