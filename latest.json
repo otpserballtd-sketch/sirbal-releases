@@ -1,7 +1,8 @@
 {
-  "version": "20261223112107",
-  "notes": "النشر من المنصة صار كإصدار (Release) في GitHub، فيقبل حجم المثبّت.",
-  "size": 75874816,
-  "sha256": "3f5fc625b149d2c1dac8de519740a4147bf42ba35adfa2bdb6c637dc11e7e238",
-  "sig": "nfac+VsdMaCuo3VqE4ttqL3QvkqAqnwsHzMDYZK/jn1gYefLM6MzGjUxSj3WEU6ponv1dwfwT1E6qGwd1+7vDg=="
+  "notes": "مسح جماعي",
+  "sha256": "0efe6c28420f8980b3ea9cf81349a25abfa374b28d69ecc2bac4bc3535470089",
+  "sig": "zv7BhKYGGqAUbVOvf3y8FlsdW3evZwtFPobJTIlAYQADAFcPoLjhclYvLF4eHVFHABcZU5h2jk7d7u4quUZPAw==",
+  "size": 75881472,
+  "tag": "v20261223135513",
+  "version": "20261223135513"
 }
