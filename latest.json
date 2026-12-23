@@ -1,7 +1,7 @@
 {
-  "version": "20261223085407",
-  "notes": "تطبيق الجوال: اعتماد الأجهزة الجديدة من المنصة، وخيار قفل الدخول من الرابط، والتحديث الداخلي لتطبيق الأندرويد 1.3.",
-  "size": 75809280,
-  "sha256": "b920ea3638cacf23085b5899ef8e4ff252b6d3903a706e709ccc727924d64e8f",
-  "sig": "7i5+zRjVjXLGgQBbwbKZuZl4B807Nc2EUtpCDJayH23+OQT2hxrviXpaQZb09vZF/bH/4rVIhAHg8++CguA/AA=="
+  "version": "20261223091219",
+  "notes": "تطبيق الجوال: شاشة اعتماد الأجهزة لمدير النظام داخل التطبيق.",
+  "size": 75816448,
+  "sha256": "3d2a58cc710daf294383db602bc90049f13aa7f2290f458b55baf6b7d92d4408",
+  "sig": "+94Zzihd/csRQB3Fv+Pk4Xk2QVbBMqLFALQiO+/nDw+dGYnmsbM9TwV2FpESwhu5PShJvUop4yPG7XGp20gmAg=="
 }
