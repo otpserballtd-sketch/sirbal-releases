@@ -1,7 +1,7 @@
 {
-  "version": "20261223110704",
-  "notes": "إصلاح زر «إضافة موظف» في المستقيلين، ويوم الحضور في تطبيق الجوال من 4 فجراً إلى 4 فجراً.",
-  "size": 75870720,
-  "sha256": "65b57c59715ac3dc19b8f3edb9567cff8366730135ed67de79b1acfeba77fe49",
-  "sig": "40hXtyQU3AZGdBiIxebHumnx2dg5b4cW38HLb0asnLaopeiekZWGBm8R51lEfjt6jgdl4bBQXwB6AELe5qOhAA=="
+  "version": "20261223112107",
+  "notes": "النشر من المنصة صار كإصدار (Release) في GitHub، فيقبل حجم المثبّت.",
+  "size": 75874816,
+  "sha256": "3f5fc625b149d2c1dac8de519740a4147bf42ba35adfa2bdb6c637dc11e7e238",
+  "sig": "nfac+VsdMaCuo3VqE4ttqL3QvkqAqnwsHzMDYZK/jn1gYefLM6MzGjUxSj3WEU6ponv1dwfwT1E6qGwd1+7vDg=="
 }
