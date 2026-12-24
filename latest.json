@@ -1,8 +1,8 @@
 {
-  "notes": "7",
-  "sha256": "68549352773edcd6b93b717e88d23cb60b8c43cd265a0f15e0d942f64e885142",
-  "sig": "gdIp+mqOfLa3PlD6PvvUNliw5p7Fq6qhYYEf4pt9KPnILzHCIS4iG5sVKy+DrwhBDH85gOBF0N5AEruVyOo9CQ==",
-  "size": 75994112,
-  "tag": "v20261224094839",
-  "version": "20261224094839"
+  "notes": "8",
+  "sha256": "c609a3059b59cbc6f9b9e928fd57d0c409d7c51ceb572aa3e11b42d6842ac366",
+  "sig": "Bg8FGVmeh05viFqeg+RB63AR1SN+1LSlqcRGROex4jPvIk2QhlEC15dPUCNLGajDgggsS0UvtUJnuOeRf3SwDQ==",
+  "size": 76020736,
+  "tag": "v20261224141006",
+  "version": "20261224141006"
 }
