@@ -1,8 +1,8 @@
 {
-  "notes": "16",
-  "sha256": "3594c7012343f21c31dfbe63a38da2392ea2860839ec64d0a5b94951b1067204",
-  "sig": "IO3nfZDPTEd0ey2ufMxWFuMKmr+ClAs6fTRB3OQhSXPVnN3aCKjztu27DFtIWbZMof/SisqWBmjptc7OrUYoCA==",
-  "size": 76298752,
-  "tag": "v20261225093141",
-  "version": "20261225093141"
+  "notes": "اضافة البصمة لتطبيق",
+  "sha256": "5243725784efc060a5239dddd6c8b1b11530a3d9772c523dbed4fd262e40ef14",
+  "sig": "KxdilGromOuR70yaghLHefwDGuGbfmQGd7AYcJOrazPhjPwp4+QUnx0VQ7T9JeazKqQj64RFyeQ+Y7NId7Y+BA==",
+  "size": 74907136,
+  "tag": "v20261225132025",
+  "version": "20261225132025"
 }
