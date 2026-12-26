@@ -1,8 +1,9 @@
 {
-  "notes": "تحديث خاص بقسم السوشيل ميديا",
-  "sha256": "c198ac804b5cc714ff9e1042060563a7a656c75d36b927107d7f263054981e13",
-  "sig": "EQHVU/XmjcAqIDhsEua+mq6cIDoLpjlbRmbpTvkaEv9MXLlJrr4cW72//sOHge4PW0OS2BHREXfhPBpc/4WgBQ==",
-  "size": 75017728,
-  "tag": "v20261226081846",
-  "version": "20261226081846"
+  "noNews": true,
+  "notes": "18",
+  "sha256": "c9ca4b6a383a4e880a424b4fd2f9fda38ab555faa17b5d6941212f8c57c33eb7",
+  "sig": "xoik1s6aK7jT+7Madiw5oicDhCVA2Bxn09ArofYO0JKKnWixKPJrRzVXbGmmz2c0YOIv+KOpRyk1muXJTl8jDw==",
+  "size": 75027456,
+  "tag": "v20261226085206",
+  "version": "20261226085206"
 }
