@@ -1,9 +1,9 @@
 {
   "noNews": true,
-  "notes": "5",
-  "sha256": "356ebb754b53615c6ef87f292b25f3d2981c1dd454afef9b5328dde436301d42",
-  "sig": "zmyZHH6ErLNinhaxg6EGV7UkP1imdgdaocv/KuhCRDaKYwfoEm3+0DQYsLwqZd/REQvfKI+Teg85o1e2MyAUAA==",
-  "size": 79154688,
-  "tag": "v20261231165651",
-  "version": "20261231165651"
+  "notes": "22",
+  "sha256": "bf33284e6867786d67197ddb459533b3228d1e8b46ce6274b03c7b9965e13f34",
+  "sig": "OMPmLTQ4dCY41P3tsiH0UGVQb9XdyD9pRnrQ6sTI2apbtRnclp0AAxs8hjaa8o+dQyH1XTySvEpjV0JLdwV2BA==",
+  "size": 79157248,
+  "tag": "v20261231192438",
+  "version": "20261231192438"
 }
